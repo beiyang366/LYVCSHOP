@@ -1,0 +1,1 @@
+<view><view class="goods-list"><view wx:for="{{a}}" wx:for-item="item" wx:key="d" class="goods-item" bindtap="{{item.e}}"><image src="{{item.a}}"></image><view class="price"><text>￥{{item.b}}</text></view><view class="name">{{item.c}}</view></view><view wx:if="{{b}}" class="isOver">-------我是有底线的-------</view></view></view>

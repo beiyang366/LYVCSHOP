@@ -1,0 +1,25 @@
+{
+  "hash": "34c45417",
+  "configHash": "e5f2ec08",
+  "lockfileHash": "ede55d14",
+  "browserHash": "76cde4c2",
+  "optimized": {
+    "axios": {
+      "src": "../../../../../node_modules/axios/index.js",
+      "file": "axios.js",
+      "fileHash": "bd1c353e",
+      "needsInterop": false
+    },
+    "uview-ui": {
+      "src": "../../../../../node_modules/uview-ui/index.js",
+      "file": "uview-ui.js",
+      "fileHash": "ee102df9",
+      "needsInterop": false
+    }
+  },
+  "chunks": {
+    "chunk-ZS7NZCD4": {
+      "file": "chunk-ZS7NZCD4.js"
+    }
+  }
+}

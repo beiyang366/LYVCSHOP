@@ -1,0 +1,1 @@
+<view class="contact"><image class="img" src="https://cdn.pixabay.com/photo/2024/03/28/16/44/woman-8661313_1280.jpg"></image><view class="info"><view bindtap="{{a}}">联系电话：400-888-8888（点击拨打）</view><view>校区地址：山东省临沂市香港路与李公河路交汇处(临沂职业学院经开校区)</view></view><map class="map" scale="{{b}}" longitude="{{c}}" latitude="{{d}}" markers="{{e}}"></map></view>

@@ -1,0 +1,1 @@
+<view><uni-card wx:for="{{a}}" wx:for-item="item" u-s="{{['d']}}" style="background-color:#70181b" class="card" u-i="{{item.c}}" bind:__l="__l" u-p="{{d}}"><video style="width:500px" id="myVideo" src="{{item.a}}" binderror="{{b}}" danmu-list="{{c}}" enable-danmu danmu-btn controls></video><view class="title"><view>{{item.b}}</view></view></uni-card></view>
